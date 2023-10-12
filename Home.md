@@ -1,3 +1,0 @@
-Datos Académicos
-Asignatura:
-
