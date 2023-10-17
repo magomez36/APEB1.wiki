@@ -71,7 +71,7 @@ Estudiante: Manuel Gómez
 ***
 ## Pruebas de Funcionalidad
 ![](https://github.com/magomez36/APEB1/blob/main/Pb%201.jpg)
-* **Abri el programa Apache Netbeans.**
+* **Abrí el programa Apache Netbeans.**
 
 ***
 ![](https://github.com/magomez36/APEB1/blob/main/Pb%202.jpg)
@@ -82,6 +82,8 @@ Estudiante: Manuel Gómez
 * **Luego seleccioné en la opción de ´´New Proyect´´**
 
 ***
+![](https://github.com/magomez36/APEB1/blob/main/Pb%204.jpg)
+* **Mientras estaba creando un nuevo proyecto seleccione en la carpeta de ´´Java with Maven´´ y en la otra opción ´´Java Application´´**
 
-
+***
 
