@@ -94,5 +94,7 @@ Estudiante: Manuel Gómez
 * **Para comprobar la funcionalidad coloque el siguiente comando -system.out.println- seguidamente con la frase ´´Hola mundo´´.**
 
 ***
+![](https://github.com/magomez36/APEB1/blob/main/Pb%207.jpg)
+* **Por último ejecute el comando, donde me respondio con la frase ´´Build Success´´.**
 
-
+***
