@@ -45,7 +45,10 @@ Estudiante: Manuel Gómez
 * **Seleccionamos la opcion de Apache Netbeans 19 para windows de 64 bits.**
 
 ***
+![](https://github.com/magomez36/APEB1/blob/main/netbeans%203.jpg)
+* **Hacemos click en el primer link para comenzar a descargar el instalador de netbeans.**
 
+***
 
 
 
