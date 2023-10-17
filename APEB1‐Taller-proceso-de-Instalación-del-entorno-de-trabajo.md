@@ -65,6 +65,10 @@ Estudiante: Manuel Gómez
 * **Esperamos de 2 a 4 minutos hasta que se instale Netbeans.**
 
 ***
+![](https://github.com/magomez36/APEB1/blob/main/netbeans%208.jpg)
+* **Despues de que se haya instalado presionamos en el boton con el nombre ´´Finish´´ para dar terminada la instalación.**
+
+***
 
 
 ## Pruebas de Funcionalidad
