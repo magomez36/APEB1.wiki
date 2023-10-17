@@ -90,6 +90,9 @@ Estudiante: Manuel Gómez
 * **Luego seleccione la ruta o el lugar donde se iba a guardar el proyecto.**
 
 ***
+![](https://github.com/magomez36/APEB1/blob/main/Pb%206.jpg)
+* **Para comprobar la funcionalidad coloque el siguiente comando -system.out.println- seguidamente con la frase ´´Hola mundo´´.**
 
+***
 
 
