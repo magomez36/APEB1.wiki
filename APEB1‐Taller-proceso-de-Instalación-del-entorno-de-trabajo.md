@@ -18,6 +18,11 @@ Estudiante: Manuel Gómez
 
 ***
 
+![](https://github.com/magomez36/APEB1/blob/main/Imagen%20de%20WhatsApp%202023-10-17%20a%20las%2000.53.48_18447824.jpg)
+* **Seleccionamos el link de descarga conforme las caracteristicas de nuestro pc, en mi caso es windows de 64 bits.**
+
+***
+
 
 ## Instalación de NetBeans
 ## Pruebas de Funcionalidad
