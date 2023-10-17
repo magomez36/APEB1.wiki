@@ -31,9 +31,10 @@ Estudiante: Manuel Gómez
 ![](https://github.com/magomez36/APEB1/blob/main/6%20apebi1.jpg)
 * **Esperamos de 1 a 2 minutos para que finalice la instalación.**
 
+***
+![](https://github.com/magomez36/APEB1/blob/main/7%20apebi1.jpg)
+* **Luego de que se haya instalado Java pulsamos en el boton con el nombre ´´Close´´ para cerrar la ventana.**
 
-
-
-
+***
 ## Instalación de NetBeans
 ## Pruebas de Funcionalidad
