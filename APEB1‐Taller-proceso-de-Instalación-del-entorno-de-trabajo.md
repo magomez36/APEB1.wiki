@@ -75,6 +75,13 @@ Estudiante: Manuel Gómez
 
 ***
 ![](https://github.com/magomez36/APEB1/blob/main/Pb%202.jpg)
-* **Seleccioné en el botón con el nombre ´´File´´ para crear un nuevo proyecto.**
+* **Despues de que haya habierto el programa, pulsé en el botón con el nombre ´´File´´.**
 
 ***
+![](https://github.com/magomez36/APEB1/blob/main/Pb%203.jpg)
+* **Luego seleccioné en la opción de ´´New Proyect´´**
+
+***
+
+
+
