@@ -46,10 +46,13 @@ Estudiante: Manuel Gómez
 
 ***
 ![](https://github.com/magomez36/APEB1/blob/main/netbeans%203.jpg)
-* **Hacemos click en el primer link para comenzar a descargar el instalador de netbeans.**
+* **Hacemos click en el primer link para comenzar a descargar el instalador de Netbeans.**
 
 ***
+![](https://github.com/magomez36/APEB1/blob/main/netbeans%204.jpg)
+* **Ejecutamos como administrador el instalador de Netbeans.**
 
+***
 
 
 
