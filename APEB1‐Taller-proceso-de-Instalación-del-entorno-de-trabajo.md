@@ -12,14 +12,16 @@ Estudiante: Manuel Gómez
 * **Primeramente nos dirigimos a la pagina oficial de Oracle para descargar Java.**
 
 ***
-
 ![](https://github.com/magomez36/APEB1/blob/main/Imagen%20de%20WhatsApp%202023-10-17%20a%20las%2000.53.48_c2825780.jpg)
 * **Luego buscamos la versión de java que necesitamos, en este caso es Java SE 20.**
 
 ***
-
 ![](https://github.com/magomez36/APEB1/blob/main/Imagen%20de%20WhatsApp%202023-10-17%20a%20las%2000.53.48_18447824.jpg)
 * **Seleccionamos el link de descarga conforme las caracteristicas de nuestro pc, en mi caso es windows de 64 bits.**
+
+***
+![](https://github.com/magomez36/APEB1/blob/main/4%20apebi1.jpg)
+* **Luego de descargar el instalador, ejecutamos como administrador para comenzar a instalar Java**
 
 ***
 
