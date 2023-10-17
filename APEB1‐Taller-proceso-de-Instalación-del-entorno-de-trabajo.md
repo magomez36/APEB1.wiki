@@ -21,9 +21,18 @@ Estudiante: Manuel Gómez
 
 ***
 ![](https://github.com/magomez36/APEB1/blob/main/4%20apebi1.jpg)
-* **Luego de descargar el instalador, ejecutamos como administrador para comenzar a instalar Java**
+* **Luego de descargar el instalador, ejecutamos como administrador para comenzar a instalar Java.**
 
 ***
+![](https://github.com/magomez36/APEB1/blob/main/5%20apebi1.jpg)
+* **Pulsamos en el boton donde dice ´´next´´ para instalar java.**
+
+***
+
+
+
+
+
 
 
 ## Instalación de NetBeans
