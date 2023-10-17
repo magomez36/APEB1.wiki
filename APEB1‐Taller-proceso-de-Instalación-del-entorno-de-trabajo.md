@@ -70,4 +70,7 @@ Estudiante: Manuel Gómez
 
 ***
 ## Pruebas de Funcionalidad
+![](https://github.com/magomez36/APEB1/blob/main/Pb%201.jpg)
+* **Abrimos el programa Apache Netbeans.**
 
+***
