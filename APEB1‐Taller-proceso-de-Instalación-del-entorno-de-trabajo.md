@@ -37,4 +37,16 @@ Estudiante: Manuel Gómez
 
 ***
 ## Instalación de NetBeans
+![](https://github.com/magomez36/APEB1/blob/main/netbeans%201.jpg)
+* **Nos dirgimos a la pagina oficial de Apache NetBeans**
+
+***
+
+
+
+
+
+
+
+
 ## Pruebas de Funcionalidad
