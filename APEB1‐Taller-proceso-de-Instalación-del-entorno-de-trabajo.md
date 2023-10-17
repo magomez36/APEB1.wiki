@@ -57,6 +57,12 @@ Estudiante: Manuel Gómez
 * **Aceptamos los terminos de Netbeans para continuar con la instalación.**
 
 ***
+![](https://github.com/magomez36/APEB1/blob/main/netbeans%206.jpg)
+* **Seleccionamos el lugar del almacenamiento para instalar Netbeans.**
+
+***
+
+
 
 
 
