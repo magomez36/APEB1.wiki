@@ -79,11 +79,17 @@ Estudiante: Manuel Gómez
 
 ***
 ![](https://github.com/magomez36/APEB1/blob/main/Pb%203.jpg)
-* **Luego seleccioné en la opción de ´´New Proyect´´**
+* **Luego seleccioné en la opción de ´´New Proyect´´.**
 
 ***
 ![](https://github.com/magomez36/APEB1/blob/main/Pb%204.jpg)
-* **Mientras estaba creando un nuevo proyecto seleccione en la carpeta de ´´Java with Maven´´ y en la otra opción ´´Java Application´´**
+* **Mientras estaba creando un nuevo proyecto seleccione en la carpeta de ´´Java with Maven´´ y en la otra opción ´´Java Application´´.**
 
 ***
+![](https://github.com/magomez36/APEB1/blob/main/Pb%205.jpg)
+* **Luego seleccione la ruta o el lugar donde se iba a guardar el proyecto.**
+
+***
+
+
 
