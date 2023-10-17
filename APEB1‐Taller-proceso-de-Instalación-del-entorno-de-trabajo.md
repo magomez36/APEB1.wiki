@@ -25,7 +25,7 @@ Estudiante: Manuel Gómez
 
 ***
 ![](https://github.com/magomez36/APEB1/blob/main/5%20apebi1.jpg)
-* **Pulsamos en el boton donde dice ´´next´´ para instalar java.**
+* **Pulsamos en el boton con el nombre ´´next´´ para instalar java.**
 
 ***
 
