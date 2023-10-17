@@ -28,8 +28,8 @@ Estudiante: Manuel Gómez
 * **Pulsamos en el boton con el nombre ´´next´´ para instalar java.**
 
 ***
-
-
+![](https://github.com/magomez36/APEB1/blob/main/6%20apebi1.jpg)
+* **Esperamos de 1 a 2 minutos para que finalice la instalación.**
 
 
 
