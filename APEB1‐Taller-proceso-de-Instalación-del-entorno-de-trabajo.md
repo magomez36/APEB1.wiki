@@ -75,6 +75,6 @@ Estudiante: Manuel Gómez
 
 ***
 ![](https://github.com/magomez36/APEB1/blob/main/Pb%202.jpg)
-* **Seleccione en el icono de una carpeta con un mas crear un nuevo proyecto.**
+* **Seleccioné en el botón con el nombre ´´File´´ para crear un nuevo proyecto.**
 
 ***
