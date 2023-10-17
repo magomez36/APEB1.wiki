@@ -58,12 +58,13 @@ Estudiante: Manuel Gómez
 
 ***
 ![](https://github.com/magomez36/APEB1/blob/main/netbeans%206.jpg)
-* **Seleccionamos el lugar del almacenamiento para instalar Netbeans.**
+* **Seleccionamos el lugar del almacenamiento y luego presionamos en el boton con el nombre ´´next´´ para instalar Netbeans.**
 
 ***
+![](https://github.com/magomez36/APEB1/blob/main/netbeans%207.jpg)
+* **Esperamos de 2 a 4 minutos hasta que se instale Netbeans.**
 
-
-
+***
 
 
 ## Pruebas de Funcionalidad
