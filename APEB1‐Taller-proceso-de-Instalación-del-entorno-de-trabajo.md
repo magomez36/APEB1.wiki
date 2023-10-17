@@ -53,7 +53,10 @@ Estudiante: Manuel Gómez
 * **Ejecutamos como administrador el instalador de Netbeans.**
 
 ***
+![](https://github.com/magomez36/APEB1/blob/main/netbeans%205.jpg)
+* **Aceptamos los terminos de Netbeans para continuar con la instalación.**
 
+***
 
 
 
