@@ -25,7 +25,7 @@ Estudiante: Manuel Gómez
 
 ***
 ![](https://github.com/magomez36/APEB1/blob/main/5%20apebi1.jpg)
-* **Pulsamos en el boton con el nombre ´´next´´ para instalar java.**
+* **Pulsamos en el boton con el nombre ´´Next´´ para instalar java.**
 
 ***
 ![](https://github.com/magomez36/APEB1/blob/main/6%20apebi1.jpg)
@@ -58,7 +58,7 @@ Estudiante: Manuel Gómez
 
 ***
 ![](https://github.com/magomez36/APEB1/blob/main/netbeans%206.jpg)
-* **Seleccionamos el lugar del almacenamiento y luego presionamos en el boton con el nombre ´´next´´ para instalar Netbeans.**
+* **Seleccionamos el lugar del almacenamiento y luego presionamos en el boton con el nombre ´´Next´´ para instalar Netbeans.**
 
 ***
 ![](https://github.com/magomez36/APEB1/blob/main/netbeans%207.jpg)
@@ -69,6 +69,5 @@ Estudiante: Manuel Gómez
 * **Despues de que se haya instalado presionamos en el boton con el nombre ´´Finish´´ para dar terminada la instalación.**
 
 ***
-
-
 ## Pruebas de Funcionalidad
+
