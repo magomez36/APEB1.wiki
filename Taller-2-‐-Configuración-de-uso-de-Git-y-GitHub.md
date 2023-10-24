@@ -128,5 +128,5 @@
 > ## 24. Comprobacion de Archivos Subidos del Nuevo Proyecto
 ![](https://github.com/magomez36/APEB1/blob/main/Taller%202%20-%20Capturas%20del%20uso%20de%20Git/25.%20Uso%20de%20Git.jpg)
 * Por último verifico que el repositorio de mi cuenta de **GitHub** esté actualizado.
-* Donde puedo darme cuenta que se subieron los archivos del nuevo proyecto.
+* Donde puedo darme cuenta que **si se subieron** los archivos del nuevo proyecto.
 ***
