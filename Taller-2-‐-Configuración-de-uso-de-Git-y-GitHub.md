@@ -1,1 +1,1 @@
-s
+## Configuración de uso de Git
